@@ -64,9 +64,12 @@ row_number()over(partition by order_date,customer_id,product_category,region,qua
 unit_price,discount,payment_method,delivery_days,customer_rating,revenue)AS row_num
 from ecommerce_sales.ecommerce_sales_analytics_5000;
 
+
 ================
 Data Exploration
 ================
+
+
 select product_category,sum(revenue) as total_revenue
 from  ecommerce_sales_analytics2
 group by product_category
@@ -140,6 +143,8 @@ LIMIT 10;
 =======
 KPIS
 =======
+
+
 ##Total Revenue
 Select sum(revenue) AS total_revenue
 from ecommerce_sales_analytics2;
